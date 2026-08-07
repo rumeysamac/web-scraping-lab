@@ -1,0 +1,18 @@
+# Python Sanal Ortam Klasörü (Kesinlikle yüklenmemeli)
+venv/
+ENV/
+env/
+
+# Python Önbellek Dosyaları
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE ve Sistem Dosyaları
+.vscode/
+.idea/
+.DS_Store
+
+# Çekilen Veri Dosyaları (Repo boyutunu küçük tutmak için)
+*.csv
+*.json
